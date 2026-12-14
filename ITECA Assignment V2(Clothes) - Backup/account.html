@@ -1,0 +1,174 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap" rel="stylesheet">    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap');
+        </style>
+        
+    <title>Home</title>
+</head>
+
+<body>
+
+        <!--Navigation bar-->
+        <nav class="navBar" id="nav">
+        <div class="navTop" >
+            <div class="navItem">
+                <!-- <h3 class="homeLink" href="">Home</h3> -->
+                <a href="index.html">Home</a>
+            </div>
+            <div class="navItem">
+                <!-- <h3 class="shopLink" href="shop.html">Shop</h3> -->
+                <a href="shop.html">Shop</a>
+            </div>
+            <div class="navItem">
+                <!-- <h3 class="contactLink" href="#">Contact Us</h3> -->
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="navItem">
+                <!-- <h3 class="profileLink" href="#">Profile</h3> -->
+                <a href="account.html">Account</a>
+            </div>   
+            <div class="navItem">
+                <!-- <h3 class="shoppingCart" href="#">Cart</h3> -->
+                <a href="cart.html">Cart</a>
+            </div>
+                  
+        </div>
+
+        <!-- <div class="navBottom">
+            <h3 class="menuItem">SUMMERS</h3>
+            <h3 class="menuItem">1906R</h3>
+            <h3 class="menuItem">Spiridon</h3>
+            <h3 class="menuItem">Wave Runner</h3>
+            <h3 class="menuItem">NANO</h3>
+        </div> -->
+    </nav>
+
+
+        <!-- Account -->
+        <section id="accountSec">
+         <div class="account">
+            <div>
+                <h3 class="accountTitle">Account Info</h3>
+                <hr>
+                <div class="accountInfo">
+                    <p>Name: <span>John</span></p>
+                    <p>Email: <span>john@email.com</span></p>
+                    <p><a href="" id="ordersBtn">Your orders</a></p>
+                    <p><a href="" id="logoutBtn">Logout</a></p>
+                </div>
+            </div>
+            <div>
+                    <form id="accountForm">
+                        <h3>Change Password</h3>
+                        <hr>
+                        <div class="formGroup">
+                            <label>Password</label><br>
+                            <input type="password" class="formControl" id="accountPassword" placeholder="" required>
+                        </div>
+                         <div class="formGroup">
+                            <label>Confirm Password</label><br>
+                            <input type="password" class="formControl" id="accountConfirmPassword" placeholder="" required>
+                        </div>
+                        <div class="formGroup">
+                            <input type="submit" class="btn" id="changePasswordBtn" value="Change Password">
+                        </div>
+                    </form>
+                </div>
+         </div>
+        </section>
+
+        <!-- Orders -->
+         <section id="ordersSec">
+        <div class="orders">
+            <h2 class="ordersTitle">Your orders</h2>
+            <hr width="30px">
+
+            <table class="ordersTable">
+                <tr>
+                    <th>Product</th>
+                    <th>Date</th>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="productInfo">
+                            <img src="Clothes/Pants 1.png" alt="">
+                            <div>
+                                <p>Olive Pants</p>
+                            </div>
+                        </div>
+                    </td>
+
+                    <td>
+                        <span>2026-05-05</span>
+                    </td>
+
+                </tr>
+            </table>
+
+
+
+
+
+        <!-- Footer -->
+        <footer>
+            <div class="footerLeft">
+                <div class="footerMenu">
+                    <h1 class="fmenuTitle">About Us</h1>
+                    <ul class="fList">
+                        <li class="fListItem">Company</li>
+                        <li class="fListItem">Contact</li>
+                        <li class="fListItem">Careers</li>
+                        <li class="fListItem">Affliates</li>
+                        <li class="fListItem">Stores</li>
+                    </ul>
+                </div>
+                <div class="footerMenu">
+                    <h1 class="fmenuTitle">Useful Links</h1>
+                    <ul class="fList">
+                        <li class="fListItem">Support</li>
+                        <li class="fListItem">Refund</li>
+                        <li class="fListItem">FAQ</li>
+                        <li class="fListItem">Feedback</li>
+                        <li class="fListItem">Stories</li>
+                    </ul>
+                </div>
+                <div class="footerMenu">
+                    <h1 class="fmenuTitle">Products</h1>
+                    <ul class="fList">
+                        <li class="fListItem">MENS</li>
+                        <li class="fListItem">WOMENS</li>
+                        <li class="fListItem">NEW</li>
+                        <li class="fListItem">UNISEX</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footerRight">
+                <div class="footerRightMenu">
+                    <h1 class="fmenuTitle">Subrcibe to our newsletter</h1>
+                    <div class="fmail">
+                        <input type="text" placeholder="Deez@email.com" class="fInput">
+                        <button class="fButton">Subrcibe</button>
+                    </div>
+                </div>
+                <div class="footerRightMenu">
+                    <h1 class="fmenuTitle">Follow Us</h1>
+                    <div class="fIcons">
+                        <img src="facebook-logo.png" alt="" class="fIcon">
+                        <img src="Instagram-Logo.png" alt="" class="fIcon">
+                    </div>
+                </div>
+                <div class="footerRightMenu">
+                    <span class="copyright">@GoonPalace. All rights reserved 2025</span>
+                </div>
+            </div>
+        </footer>
+    
+    
+        <script src="app.js"></script>
+</body>
+</html>

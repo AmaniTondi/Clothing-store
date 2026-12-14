@@ -1,0 +1,320 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap" rel="stylesheet">    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap');
+        </style>
+        
+    <title>Shop</title>
+
+    <style>
+        .product{
+            padding-top: 10px;
+            padding-bottom: 50px;
+            padding-left: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .product img{
+            box-sizing: border-box;
+            object-fit: cover;
+        }
+        
+        .shopTitle{
+            padding-top: 9%;
+            margin-left: 20px;
+            font-weight: 300;
+            font-size: 30px;
+        }
+
+        /* Pagination links */
+        .pagination a {
+        color: black;
+        float: left;
+        padding: 8px 16px;
+        text-decoration: none;
+        transition: background-color .3s;
+        }
+
+        /* Style the active/current link */
+        .pagination a.active {
+        background-color: dodgerblue;
+        color: white;
+        }
+
+        /* Add a grey background color on mouse-over */
+        .pagination a:hover:not(.active) {
+            background-color: #ddd;
+        }
+
+        .pagination {
+            display: flex;
+            border: solid 1px black;
+        }
+    </style>
+</head>
+
+
+<body>
+    <!--Navigation bar-->
+    <nav class="navBar" id="nav">
+        <div class="navTop" >
+            <div class="navItem">
+                <!-- <h3 class="homeLink" href="">Home</h3> -->
+                <a href="index.html">Home</a>
+            </div>
+            <div class="navItem">
+                <!-- <h3 class="shopLink" href="shop.html">Shop</h3> -->
+                <a href="shop.html">Shop</a>
+            </div>
+            <div class="navItem">
+                <!-- <h3 class="contactLink" href="#">Contact Us</h3> -->
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="navItem">
+                <!-- <h3 class="profileLink" href="#">Profile</h3> -->
+                <a href="account.html">Account</a>
+            </div>   
+            <div class="navItem">
+                <!-- <h3 class="shoppingCart" href="#">Cart</h3> -->
+                <a href="cart.html">Cart</a>
+            </div>
+                  
+        </div>
+
+        <!-- <div class="navBottom">
+            <h3 class="menuItem">SUMMERS</h3>
+            <h3 class="menuItem">1906R</h3>
+            <h3 class="menuItem">Spiridon</h3>
+            <h3 class="menuItem">Wave Runner</h3>
+            <h3 class="menuItem">NANO</h3>
+        </div> -->
+    </nav>
+
+        <!-- Featured products -->
+        <section id="product">
+            <div class="shopTitle">
+                <h1 class="featuredTitle">Shop</h1>
+                <p>Browse our inventory</p>
+            </div>
+            <div class="product" id="product">
+                <div onclick="window.location.href='single_product.html'" class="productDetails">
+                    <h1 class="productTitle">Shirt 1</h1>
+                    <img src="Clothes\Shirt 1.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div onclick="window.location.href='single_product.html'" class="productDetails">
+                    <h1 class="productTitle">Pants 2</h1>
+                    <img src="Clothes\Pants 2.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div onclick="window.location.href='single_product.html'" class="productDetails">
+                    <h1 class="productTitle">Shoes 3</h1>
+                    <img src="Clothes\shoes 3.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div onclick="window.location.href='single_product.html'" class="productDetails">
+                    <h1 class="productTitle">Shirt 4</h1>
+                    <img src="Clothes\Shirt 4.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <!-- Pants -->
+                <div class="productDetails">
+                    <h1 class="productTitle">Cuffed Cargos</h1>
+                    <img src="Clothes\Pants 1.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div class="productDetails">
+                    <h1 class="productTitle">Uncuffed Cargos</h1>
+                    <img src="Clothes\Pants 2.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div class="productDetails">
+                    <h1 class="productTitle">Chinos</h1>
+                    <img src="Clothes\Pants 3.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div class="productDetails">
+                    <h1 class="productTitle">Sweatpants</h1>
+                    <img src="Clothes\Pants 4.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <!-- Shirts -->
+                <div class="productDetails">
+                    <h1 class="productTitle">Polo Shirt</h1>
+                    <img src="Clothes\Shirt 1.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div class="productDetails">
+                    <h1 class="productTitle">Galaxy Boy</h1>
+                    <img src="Clothes\Shirt 2.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div class="productDetails">
+                    <h1 class="productTitle">G-Star</h1>
+                    <img src="Clothes\Shirt 3.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+                <div class="productDetails">
+                    <h1 class="productTitle">Timberlands</h1>
+                    <img src="Clothes\Shirt 4.png" alt="productImg" width="100vh" class="productImg">
+                    <h2 class="productPrice">R2500</h2>
+                    <p class="productDesc">Jajajajajajaje jeijdosmnc</p>         
+                    <div class="colors">
+                        <div class="color"></div>
+                        <div class="color"></div>
+                    </div>
+                    <button class="productButton">PURCHASE</button>
+                </div>
+            </div>
+
+
+        </section>
+
+        <div class="pagination">
+            <a href="#">&laquo;</a>
+            <a class="active" href="#">1</a>
+            <a class="" href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#">6</a>
+            <a href="#">&raquo;</a>
+        </div>
+        
+
+
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footerLeft">
+            <div class="footerMenu">
+                <h1 class="fmenuTitle">About Us</h1>
+                <ul class="fList">
+                    <li class="fListItem">Company</li>
+                    <li class="fListItem">Contact</li>
+                    <li class="fListItem">Careers</li>
+                    <li class="fListItem">Affliates</li>
+                    <li class="fListItem">Stores</li>
+                </ul>
+            </div>
+            <div class="footerMenu">
+                <h1 class="fmenuTitle">Useful Links</h1>
+                <ul class="fList">
+                    <li class="fListItem">Support</li>
+                    <li class="fListItem">Refund</li>
+                    <li class="fListItem">FAQ</li>
+                    <li class="fListItem">Feedback</li>
+                    <li class="fListItem">Stories</li>
+                </ul>
+            </div>
+            <div class="footerMenu">
+                <h1 class="fmenuTitle">Products</h1>
+                <ul class="fList">
+                    <li class="fListItem">MENS</li>
+                    <li class="fListItem">WOMENS</li>
+                    <li class="fListItem">NEW</li>
+                    <li class="fListItem">UNISEX</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footerRight">
+            <div class="footerRightMenu">
+                <h1 class="fmenuTitle">Subrcibe to our newsletter</h1>
+                <div class="fmail">
+                    <input type="text" placeholder="Deez@email.com" class="fInput">
+                    <button class="fButton">Subrcibe</button>
+                </div>
+            </div>
+            <div class="footerRightMenu">
+                <h1 class="fmenuTitle">Follow Us</h1>
+                <div class="fIcons">
+                    <img src="facebook-logo.png" alt="" class="fIcon">
+                    <img src="Instagram-Logo.png" alt="" class="fIcon">
+                </div>
+            </div>
+            <div class="footerRightMenu">
+                <span class="copyright">@GoonPalace. All rights reserved 2025</span>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
